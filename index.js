@@ -241,3 +241,144 @@
 
 // }
 // console.log(a+b);
+
+
+// // map 
+// let numbers = Array.from({ length: 100 }, (_, i) => i + 1);
+
+// console.log(numbers);
+
+
+// let numbers =[ 1 ,2,3,4,5,6,,7,8 ];
+
+// let result = numbers.map(num => num * 2);
+
+// console.log(result);
+
+
+    
+
+// promises. 
+
+
+//  class Rectangle {
+//    constructor( width, height,color){
+
+//     this.width = width;
+//     this.height= height;
+//     this.color= color;
+
+//    }
+//     area(){
+//       const area = this.width*this.height;
+//       return area;
+
+//     }
+//     perimeter() {
+//       return 2 * (this.width+ this.height);
+
+
+//     }
+//  }
+//  const rect = new Rectangle(2,4, "red");
+//  const are = rect.perimeter();
+//  console.log(are) ;
+
+
+// var a =1;
+// a = "tejas the khadse"
+// a = true;
+// console.log(a)
+
+// var a = 3;
+// a = "love you"
+// a = false;
+// console.log(a)
+
+ // syntax of javascript
+//  1 variables  are used to store data in javascript, you declare variables using var , let, or const
+// let name="jannu"
+// const age = 30;
+// var isStudent= true;
+// {
+
+// console.log(name);
+// console.log(age);
+// console.log(isStudent);
+// // }
+//   let number= 42;
+//   let string=" tejas the moningstar";
+//   let isActive=false;
+//   let numbers=[1,2,3,4,5,56,6,];
+//   {
+//     console.log(number);
+// //     console.log(string);
+// //     console.log(isActive);
+// //     console.log(numbers);
+// //   }
+//   let name = "tejas";
+//   console.log("string:",name);
+  
+
+// let name = " tejasd tejj we";
+// {
+// console.log(name);
+// // }
+// let age = 31;
+// let price= 423432;
+
+
+// {
+//   console.log(age);
+//   console.log(price);
+
+// }
+
+
+// 1. String
+let name = "Tejas";
+console.log("String:", name);
+
+// 2. Number
+let age = 21;
+let price = 99.99;
+console.log("Number:", age);
+console.log("Number:", price);
+
+// 3. BigInt
+let bigNumber = 9007199254740991n;
+console.log("BigInt:", bigNumber);
+
+// 4. Boolean
+let isStudent = true;
+console.log("Boolean:", isStudent);
+
+// 5. Undefined
+let city;
+console.log("Undefined:", city);
+
+// 6. Null
+let car = null;
+console.log("Null:", car);
+
+// 7. Symbol
+let id = Symbol("id");
+console.log("Symbol:", id);
+
+// 8. Object
+let person = {
+    name: "Tejas",
+    age: 21,
+    city: "Pune"
+};
+console.log("Object:", person);
+
+// 9. Array (Object ka type)
+let fruits = ["Apple", "Mango", "Banana"];
+console.log("Array:", fruits);
+
+// 10. Function (Object ka type)
+function greet() {
+    return "Hello Tejas";
+}
+console.log("Function:", greet());
