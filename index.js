@@ -335,50 +335,87 @@
 // }
 
 
-// 1. String
-let name = "Tejas";
-console.log("String:", name);
+// // 1. String
+// let name = "Tejas";
+// console.log("String:", name);
 
-// 2. Number
-let age = 21;
-let price = 99.99;
-console.log("Number:", age);
-console.log("Number:", price);
+// // 2. Number
+// let age = 21;
+// let price = 99.99;
+// console.log("Number:", age);
+// console.log("Number:", price);
 
-// 3. BigInt
-let bigNumber = 9007199254740991n;
-console.log("BigInt:", bigNumber);
+// // 3. BigInt
+// let bigNumber = 9007199254740991n;
+// console.log("BigInt:", bigNumber);
 
-// 4. Boolean
-let isStudent = true;
-console.log("Boolean:", isStudent);
+// // 4. Boolean
+// let isStudent = true;
+// console.log("Boolean:", isStudent);
 
-// 5. Undefined
-let city;
-console.log("Undefined:", city);
+// // 5. Undefined
+// let city;
+// console.log("Undefined:", city);
 
-// 6. Null
-let car = null;
-console.log("Null:", car);
+// // 6. Null
+// let car = null;
+// console.log("Null:", car);
 
-// 7. Symbol
-let id = Symbol("id");
-console.log("Symbol:", id);
+// // 7. Symbol
+// let id = Symbol("id");
+// console.log("Symbol:", id);
 
-// 8. Object
-let person = {
-    name: "Tejas",
-    age: 21,
-    city: "Pune"
-};
-console.log("Object:", person);
+// // 8. Object
+// let person = {
+//     name: "Tejas",
+//     age: 21,
+//     city: "Pune"
+// };
+// console.log("Object:", person);
 
-// 9. Array (Object ka type)
-let fruits = ["Apple", "Mango", "Banana"];
-console.log("Array:", fruits);
+// // 9. Array (Object ka type)
+// let fruits = ["Apple", "Mango", "Banana"];
+// console.log("Array:", fruits);
 
-// 10. Function (Object ka type)
-function greet() {
-    return "Hello Tejas";
-}
-console.log("Function:", greet());
+// // 10. Function (Object ka type)
+// function greet() {
+//     return "Hello Tejas";
+// }
+// console.log("Function:", greet());
+
+// let sum= 12+ 23;
+// let isEqual = (10 == 10);
+// let isTrue = (true && false);
+// {
+//   console.log(sum);
+//   console.log(isEqual);
+//   console.log(isTrue);
+// }
+
+// let sum = 32 - 43;
+// let isEqual = ( 10 === 10);
+// let isTrue = ( true && false);
+// {
+//   console.log(sum);
+//   console.log(isEqual);
+//   console.log(isTrue);
+// }
+
+// let number =(45);
+// let string = " tejas";
+// let isActive = false;
+// let numbers = [ 1,2,3];
+// {
+//   console.log(number);
+//   console.log(string);
+//   console.log(isActive);
+//   console.log(numbers);
+
+// }
+
+// function greet(name){
+//   return "Hello, "  + name;
+
+// }
+// let message = greet("love");
+// console.log(message);
